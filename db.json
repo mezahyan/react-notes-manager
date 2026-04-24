@@ -1,0 +1,65 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "title": "First Note",
+      "content": "This is the content of the first note.",
+      "createdAt": "2025-06-01T12:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Second Note",
+      "content": "This is the content of the second note.",
+      "createdAt": "2026-06-02T15:30:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Third Note",
+      "content": "This is the content of the 3rd note.",
+      "createdAt": "2025-11-21T8:50:20Z"
+    },
+    {
+      "id": "4",
+      "title": "Fourth Note",
+      "content": "This is the content of the 4th note.",
+      "createdAt": "2025-11-22T9:00:00Z"
+    },
+    {
+      "id": "5",
+      "title": "Fifth Note",
+      "content": "This is the content of the 5th note.",
+      "createdAt": "2025-11-23T10:15:00Z"
+    },
+    {
+      "id": "6",
+      "title": "Sixth Note",
+      "content": "This is the content of the 6th note.",
+      "createdAt": "2025-11-24T11:30:00Z"
+    },
+    {
+      "id": "7",
+      "title": "Seventh Note",
+      "content": "This is the content of the 7th note.",
+      "createdAt": "2025-11-25T12:45:00Z"
+    },
+    {
+      "id": "8",
+      "title": "Eighth Note",
+      "content": "This is the content of the 8th note.",
+      "createdAt": "2025-11-26T14:00:00Z"
+    },
+    {
+      "id": "9",
+      "title": "Ninth Note",
+      "content": "This is the content of the 9th note.",
+      "createdAt": "2025-11-27T15:15:00Z"
+    },
+    {
+      "id": "10",
+      "title": "Tenth Note",
+      "content": "This is the content of the 10th note.",
+      "createdAt": "2025-11-28T16:30:00Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
